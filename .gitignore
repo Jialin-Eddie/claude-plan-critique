@@ -1,0 +1,13 @@
+# Session outputs — never commit user data
+sessions/*
+!sessions/.gitkeep
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Local logs
+*.log
